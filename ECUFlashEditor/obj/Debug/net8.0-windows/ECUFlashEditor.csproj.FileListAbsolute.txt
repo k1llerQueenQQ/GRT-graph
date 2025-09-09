@@ -1,0 +1,16 @@
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.MainForm.resources
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.csproj.GenerateResource.cache
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.AssemblyInfoInputs.cache
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.AssemblyInfo.cs
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.csproj.CoreCompileInputs.cache
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\bin\Debug\net8.0-windows\ECUFlashEditor.exe
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\bin\Debug\net8.0-windows\ECUFlashEditor.deps.json
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\bin\Debug\net8.0-windows\ECUFlashEditor.runtimeconfig.json
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\bin\Debug\net8.0-windows\ECUFlashEditor.dll
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\bin\Debug\net8.0-windows\ECUFlashEditor.pdb
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.dll
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\refint\ECUFlashEditor.dll
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.pdb
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ECUFlashEditor.genruntimeconfig.cache
+C:\Users\eodm2\Documents\ECUFlashEditor\ECUFlashEditor\obj\Debug\net8.0-windows\ref\ECUFlashEditor.dll
